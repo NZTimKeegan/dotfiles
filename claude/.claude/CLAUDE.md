@@ -13,6 +13,10 @@ attach the plan and its spec files (`docs/specs/*.md`, from
   the issue key.
 - Use the issue tracker MCP. If a file of the same name is already attached,
   replace it.
+- If any of these files change during `/dev-team:build`, attach each changed
+  file again when the build finishes, named with an `-as-built.md` suffix
+  (e.g. `plans/foo.md` -> `foo-as-built.md`). Keep the approved originals
+  attached; attach nothing extra if nothing changed.
 - If the MCP cannot upload attachments, post the file content as a comment
   instead, headed with the file path, and say so.
 - Report the result. Never silently skip on failure.
